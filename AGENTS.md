@@ -15,7 +15,13 @@ Lightweight macOS Launch Services bridge (`RexOpener.app`) that routes `Cmd + Cl
 - Keep configuration, implementation, and documentation owning their own facts without duplicating CLI flags or file listings unnecessarily.
 - Keep checks and fixes separate. Review diffs after any hook or formatter fix and never auto-stage files.
 - Verify according to the scope of change and report actual checks run, unverified paths, and macOS/environment constraints.
-- Follow [contribution-flow](.agents/skills/contribution-flow/SKILL.md) for branches, commits, PRs, pre-merge squash-rebase, and merge authorization.
+
+## Contributions
+
+For any change intended for commit, read [contribution-flow](.agents/skills/contribution-flow/SKILL.md) before starting. Keep the [pinned copy](.agents/contribution-flow.lock.json) unchanged between upgrades. Put project rules here.
+
+- Target `main` by default. Write commits and PRs in English. Issues are optional. When one applies, reuse it and include `Closes #<issue>` in the commit and [PR template](.github/PULL_REQUEST_TEMPLATE.md).
+- Require both [local checks](#entry-points) before committing. Respect the [host side effects](#project-boundaries) restrictions. No CI checks or changelog are configured.
 
 ## Project Boundaries
 
