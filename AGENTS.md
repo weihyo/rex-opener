@@ -18,9 +18,9 @@ Lightweight macOS Launch Services bridge (`RexOpener.app`) that routes `Cmd + Cl
 
 ## Contributions
 
-For any change intended for commit, read [contribution-flow](.agents/skills/contribution-flow/SKILL.md) before starting. Keep the [pinned copy](.agents/contribution-flow.lock.json) unchanged between upgrades. Put project rules here.
+For any change intended for commit, read [contribute](.agents/skills/contribute/SKILL.md) before starting. Keep the [pinned copy](.agents/contribute.lock.json) unchanged between upgrades. Put project rules here.
 
-- Target `main` by default. Write commits and PRs in English. Issues are optional. When one applies, reuse it and include `Closes #<issue>` in the commit and [PR template](.github/PULL_REQUEST_TEMPLATE.md).
+- Write PRs in English.
 - Require both [local checks](#entry-points) before committing. Respect the [host side effects](#project-boundaries) restrictions. No CI checks or changelog are configured.
 
 ## Project Boundaries
